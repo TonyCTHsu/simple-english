@@ -40,7 +40,7 @@ Gem::Specification.new do |spec|
   spec.bindir = "bin"
   spec.executables = ["se"]
 
-  spec.add_runtime_dependency "tree_sitter_language_pack", "~> 1.20"
+  spec.add_runtime_dependency "tree_sitter_language_pack", ">= 1.20", "< 3.0"
   spec.add_runtime_dependency "thor", "~> 1.0"
 
   # rake runs the test and lint tasks.
